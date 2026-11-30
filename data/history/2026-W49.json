@@ -1,0 +1,913 @@
+{
+  "updated_at": "2026-11-30T06:21:04Z",
+  "week": "2026-W49",
+  "total_count": 40,
+  "available_snapshots": [
+    "2026-W49",
+    "2026-W48",
+    "2026-W47",
+    "2026-W46",
+    "2026-W45"
+  ],
+  "skills": [
+    {
+      "id": "mattpocock-skills",
+      "repo": "mattpocock/skills",
+      "name": "Matt Pocock's Agent Skills",
+      "category": "Agent Tool",
+      "stars": 335767,
+      "weekly_stars": 1529,
+      "open_issues": 261,
+      "description": {
+        "en": "Production engineering skills straight from Matt Pocock's .agents directory, codifying senior-level TypeScript, testing, refactoring, and Git workflows for coding agents.",
+        "ko": "TypeScript 전문가 Matt Pocock의 실제 .agents 디렉터리에서 공개한 실무 엔지니어링 스킬셋으로, 시니어 수준의 설계·테스트·리팩토링·Git 워크플로를 코딩 에이전트에 적용합니다."
+      },
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "agent-skills",
+        "typescript",
+        "engineering",
+        "workflows",
+        "best-practices"
+      ],
+      "featured": false
+    },
+    {
+      "id": "obra-superpowers",
+      "repo": "obra/superpowers",
+      "name": "Superpowers",
+      "category": "Agent Tool",
+      "stars": 330075,
+      "weekly_stars": 1808,
+      "open_issues": 377,
+      "description": {
+        "en": "An extensible agent skills framework and standard library that equips coding agents with structured workflows, TDD discipline, and debugging superpowers.",
+        "ko": "코딩 에이전트에 체계적인 워크플로, TDD 규율, 체계적 디버깅 기능을 부여하는 확장 가능한 에이전트 스킬 프레임워크이자 표준 라이브러리입니다."
+      },
+      "url": "https://github.com/obra/superpowers",
+      "tags": [
+        "agent-framework",
+        "skills",
+        "systematic-debugging",
+        "tdd",
+        "workflow"
+      ],
+      "featured": true
+    },
+    {
+      "id": "affaan-m-ecc",
+      "repo": "affaan-m/ECC",
+      "name": "ECC (Everything Claude Code)",
+      "category": "Agent Tool",
+      "stars": 313136,
+      "weekly_stars": 1323,
+      "open_issues": 249,
+      "description": {
+        "en": "Agent harness performance optimization system providing persistent memory, learned instincts, security sandboxing, and research-first workflows for Claude Code, Codex, and Cursor.",
+        "ko": "지속성 메모리, 학습된 본능(Instincts), 보안 샌드박싱, Research-First 워크플로를 제공하여 Claude Code, Codex, Cursor의 성능과 토큰 효율을 극대화하는 에이전트 하네스 시스템입니다."
+      },
+      "url": "https://github.com/affaan-m/ECC",
+      "tags": [
+        "agent-harness",
+        "claude-code",
+        "optimization",
+        "persistent-memory",
+        "instincts",
+        "security"
+      ],
+      "featured": false
+    },
+    {
+      "id": "multica-ai-andrej-karpathy-skills",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "name": "Karpathy AI Skills",
+      "category": "Agent Tool",
+      "stars": 237256,
+      "weekly_stars": 1072,
+      "open_issues": 139,
+      "description": {
+        "en": "A comprehensive CLAUDE.md and agent skill set derived from Andrej Karpathy's observations to avoid common LLM coding pitfalls.",
+        "ko": "LLM 코딩 실수와 함정을 방지하기 위한 안드레이 카파시(Andrej Karpathy)의 인사이트를 집약한 핵심 에이전트 지침 및 스킬셋입니다."
+      },
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "karpathy",
+        "best-practices",
+        "guidelines"
+      ],
+      "featured": true
+    },
+    {
+      "id": "anomalyco-opencode",
+      "repo": "anomalyco/opencode",
+      "name": "OpenCode",
+      "category": "Coding Assistant",
+      "stars": 230067,
+      "weekly_stars": 426,
+      "open_issues": 4148,
+      "description": {
+        "en": "Leading open-source terminal coding agent featuring multi-provider LLM support, LSP code intelligence, MCP servers, and extensible agent skills.",
+        "ko": "멀티 LLM 프로바이더 지원, LSP 기반 코드 인텔리전스, MCP 서버 및 확장 스킬을 갖춘 대표적인 오픈소스 터미널 코딩 에이전트입니다."
+      },
+      "url": "https://github.com/anomalyco/opencode",
+      "tags": [
+        "coding-agent",
+        "terminal",
+        "cli",
+        "multi-model",
+        "mcp",
+        "open-source"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropics-skills",
+      "repo": "anthropics/skills",
+      "name": "Anthropic Agent Skills",
+      "category": "Agent Tool",
+      "stars": 202451,
+      "weekly_stars": 974,
+      "open_issues": 1600,
+      "description": {
+        "en": "Official specification, starter templates, and standard library for Agent Skills by Anthropic, enabling agents to run deterministic multi-step workflows.",
+        "ko": "Anthropic의 공식 Agent Skills 표준 규격, 스타터 템플릿 및 표준 라이브러리로, 코딩 에이전트가 결정론적 다단계 워크플로와 도구를 자율 실행할 수 있도록 지원합니다."
+      },
+      "url": "https://github.com/anthropics/skills",
+      "tags": [
+        "agent-skills",
+        "specification",
+        "skill-creator",
+        "anthropic",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropics-claude-code",
+      "repo": "anthropics/claude-code",
+      "name": "Claude Code",
+      "category": "Coding Assistant",
+      "stars": 157546,
+      "weekly_stars": 223,
+      "open_issues": 16069,
+      "description": {
+        "en": "Anthropic's official agentic coding CLI that lives in your terminal, understands entire codebases, runs routine workflows, and integrates natively with skills and MCP.",
+        "ko": "터미널에서 코드베이스 전체를 이해하고 멀티파일 편집, Git 워크플로, 스킬 및 MCP 도구 실행을 자율 수행하는 Anthropic의 공식 에이전트 코딩 CLI입니다."
+      },
+      "url": "https://github.com/anthropics/claude-code",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "terminal",
+        "cli",
+        "agentic-coding",
+        "mcp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "UI/UX Pro Max Skill",
+      "category": "Agent Tool",
+      "stars": 156039,
+      "weekly_stars": 913,
+      "open_issues": 89,
+      "description": {
+        "en": "AI agent skill delivering structured design intelligence, typography, color systems, and layout rules for crafting polished, non-generic UI/UX across web and mobile.",
+        "ko": "웹과 모바일 전반에서 완성도 높은 UI/UX를 구현할 수 있도록 디자인 시스템, 타이포그래피, 컬러 및 레이아웃 지능을 제공하는 AI 에이전트 전용 디자인 스킬입니다."
+      },
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "tags": [
+        "agent-skills",
+        "ui-ux",
+        "design-system",
+        "frontend",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "graphify-labs-graphify",
+      "repo": "Graphify-Labs/graphify",
+      "name": "Graphify",
+      "category": "Agent Tool",
+      "stars": 155096,
+      "weekly_stars": 838,
+      "open_issues": 1775,
+      "description": {
+        "en": "Turn any codebase, SQL schema, config, and PDF into a queryable knowledge graph via local deterministic AST parsing with zero vector store required.",
+        "ko": "벡터 DB 없이 로컬 결정론적 AST 파싱으로 코드베이스, SQL 스키마, 설정, PDF 문서를 탐색 가능한 지식 그래프로 변환하는 `/graphify` 에이전트 스킬입니다."
+      },
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "tags": [
+        "knowledge-graph",
+        "ast",
+        "tree-sitter",
+        "code-analysis",
+        "claude-code",
+        "mcp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "openai-codex",
+      "repo": "openai/codex",
+      "name": "OpenAI Codex CLI",
+      "category": "Coding Assistant",
+      "stars": 136824,
+      "weekly_stars": 148,
+      "open_issues": 28946,
+      "description": {
+        "en": "OpenAI's official open-source lightweight coding agent that runs directly in your terminal with sandboxed execution, codebase editing, MCP, and skill support.",
+        "ko": "샌드박스 실행 환경, 코드베이스 편집, MCP 및 스킬 연동을 지원하며 터미널에서 가볍고 빠르게 동작하는 OpenAI의 공식 오픈소스 코딩 에이전트입니다."
+      },
+      "url": "https://github.com/openai/codex",
+      "tags": [
+        "openai",
+        "codex",
+        "terminal",
+        "cli",
+        "coding-agent",
+        "sandbox"
+      ],
+      "featured": false
+    },
+    {
+      "id": "juliusbrussee-caveman",
+      "repo": "JuliusBrussee/caveman",
+      "name": "Caveman",
+      "category": "Agent Plugin",
+      "stars": 123758,
+      "weekly_stars": 445,
+      "open_issues": 122,
+      "description": {
+        "en": "Ultra-terse skill and local proxy plugin for coding agents that trims verbose prose and bulky tool outputs to dramatically cut token usage without losing precision.",
+        "ko": "코딩 에이전트의 장황한 답변과 방대한 도구 출력을 핵심만 남기도록 압축해 정확도를 유지하면서 토큰 사용량과 비용을 대폭 절감하는 스킬·로컬 프록시 플러그인입니다."
+      },
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "tags": [
+        "token-optimization",
+        "compression",
+        "proxy",
+        "agent-skills",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "browser-use-browser-use",
+      "repo": "browser-use/browser-use",
+      "name": "Browser Use",
+      "category": "Agent Tool",
+      "stars": 122372,
+      "weekly_stars": 144,
+      "open_issues": 596,
+      "description": {
+        "en": "Open-source AI browser agent framework that lets LLMs autonomously navigate websites, interact with complex UIs, fill forms, and execute real-world web tasks.",
+        "ko": "LLM이 실제 웹 브라우저를 직접 조작해 사이트 탐색, 복잡한 UI 클릭, 양식 입력 등 실생활 및 업무 웹 작업을 자율 수행할 수 있게 해주는 대표 오픈소스 브라우저 에이전트입니다."
+      },
+      "url": "https://github.com/browser-use/browser-use",
+      "tags": [
+        "browser-agent",
+        "web-automation",
+        "playwright",
+        "python",
+        "ai-agent"
+      ],
+      "featured": false
+    },
+    {
+      "id": "addyosmani-agent-skills",
+      "repo": "addyosmani/agent-skills",
+      "name": "Addy Osmani Agent Skills",
+      "category": "Agent Tool",
+      "stars": 121429,
+      "weekly_stars": 643,
+      "open_issues": 120,
+      "description": {
+        "en": "Production-grade software engineering skills curated by Addy Osmani for AI coding agents, covering architecture, web performance, testing, and code quality.",
+        "ko": "Addy Osmani가 큐레이션한 프로덕션급 소프트웨어 엔지니어링 스킬셋으로, 아키텍처·웹 성능 최적화·테스트·코드 품질 기준을 AI 코딩 에이전트에 적용합니다."
+      },
+      "url": "https://github.com/addyosmani/agent-skills",
+      "tags": [
+        "agent-skills",
+        "production-engineering",
+        "web-performance",
+        "best-practices",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pbakaus-impeccable",
+      "repo": "pbakaus/impeccable",
+      "name": "Impeccable",
+      "category": "Agent Tool",
+      "stars": 119107,
+      "weekly_stars": 1079,
+      "open_issues": 84,
+      "description": {
+        "en": "Design vocabulary and critique skill for coding agents that replaces generic AI-looking UI with polished typography, intentional layouts, and visual audits before shipping.",
+        "ko": "뻔한 AI풍 UI(AI slop)를 벗어나 세련된 타이포그래피·레이아웃·시각 검수 기준을 코딩 에이전트에 부여하는 프론트엔드 디자인 스킬셋입니다."
+      },
+      "url": "https://github.com/pbakaus/impeccable",
+      "tags": [
+        "agent-skills",
+        "frontend-design",
+        "ui-critique",
+        "anti-ai-slop",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "google-gemini-gemini-cli",
+      "repo": "google-gemini/gemini-cli",
+      "name": "Gemini CLI",
+      "category": "Coding Assistant",
+      "stars": 109396,
+      "weekly_stars": 141,
+      "open_issues": 785,
+      "description": {
+        "en": "Google's official open-source terminal AI agent bringing Gemini directly into your shell with native MCP server integration, code editing, and workflow automation.",
+        "ko": "네이티브 MCP 서버 연동, 코드베이스 편집 및 워크플로 자동화 기능을 갖추어 터미널에서 Gemini 에이전트를 바로 활용할 수 있는 Google의 공식 오픈소스 CLI입니다."
+      },
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "tags": [
+        "google",
+        "gemini",
+        "terminal",
+        "cli",
+        "coding-agent",
+        "mcp"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tt-a1i-archify",
+      "repo": "tt-a1i/archify",
+      "name": "Archify",
+      "category": "Agent Tool",
+      "stars": 101544,
+      "weekly_stars": 596,
+      "open_issues": 364,
+      "description": {
+        "en": "Agent skill for Claude Code and Codex that transforms ideas, plans, or existing codebases into interactive architecture diagrams and structural diagnostics.",
+        "ko": "아이디어, 설계 계획 또는 실제 코드베이스를 10가지 유형의 인터랙티브 아키텍처 다이어그램과 구조 진단 리포트로 즉시 시각화해 주는 코딩 에이전트 스킬입니다."
+      },
+      "url": "https://github.com/tt-a1i/archify",
+      "tags": [
+        "architecture-diagram",
+        "mermaid",
+        "visualization",
+        "agent-skills",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "egonex-ai-understand-anything",
+      "repo": "Egonex-AI/Understand-Anything",
+      "name": "Understand Anything",
+      "category": "Agent Tool",
+      "stars": 94935,
+      "weekly_stars": 226,
+      "open_issues": 384,
+      "description": {
+        "en": "Turn any codebase into an interactive knowledge graph you can explore and query with Claude Code, Cursor, Codex, and AI coding agents.",
+        "ko": "코드베이스를 대화형 지식 그래프로 변환하여 Claude Code, Cursor, Codex 등 코딩 에이전트와 함께 코드를 탐색하고 질의할 수 있게 해주는 도구입니다."
+      },
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "tags": [
+        "knowledge-graph",
+        "codebase-understanding",
+        "code-intelligence",
+        "ast",
+        "agent-tool"
+      ],
+      "featured": true
+    },
+    {
+      "id": "modelcontextprotocol-servers",
+      "repo": "modelcontextprotocol/servers",
+      "name": "MCP Official Servers",
+      "category": "MCP Server",
+      "stars": 92365,
+      "weekly_stars": 63,
+      "open_issues": 33,
+      "description": {
+        "en": "Official reference implementations of Model Context Protocol (MCP) servers providing tools and resources for PostgreSQL, Git, filesystem, memory, and web fetching.",
+        "ko": "PostgreSQL, Git, 파일시스템, 메모리, 웹 페치 등 다양한 도구와 리소스를 제공하는 Model Context Protocol(MCP) 공식 참조 서버 모음입니다."
+      },
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "tags": [
+        "mcp",
+        "reference-servers",
+        "tools",
+        "filesystem",
+        "postgres",
+        "git",
+        "memory"
+      ],
+      "featured": false
+    },
+    {
+      "id": "career-ops-hq-career-ops",
+      "repo": "career-ops-hq/career-ops",
+      "name": "Career Ops",
+      "category": "Agent Tool",
+      "stars": 85579,
+      "weekly_stars": 352,
+      "open_issues": 455,
+      "description": {
+        "en": "AI job search agent and skill that scans job postings, tailors ATS-optimized resumes and cover letters, and helps autofill applications for AI coding assistants and Claude Code.",
+        "ko": "채용 공고를 분석하여 ATS 최적화 이력서 및 자기소개서를 맞춤 작성하고, 채용 지원서 작성을 자동 보조하는 오픈소스 AI 구직 에이전트 스킬입니다."
+      },
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "tags": [
+        "resume-builder",
+        "job-search",
+        "auto-apply",
+        "ats-optimization",
+        "agent-skill",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hugohe3-ppt-master",
+      "repo": "hugohe3/ppt-master",
+      "name": "PPT Master",
+      "category": "Agent Tool",
+      "stars": 81270,
+      "weekly_stars": 497,
+      "open_issues": 1,
+      "description": {
+        "en": "AI agent tool that transforms documents or topics into real, native PowerPoint presentations with animations, data charts, and voice narration.",
+        "ko": "문서나 주제를 애니메이션, 데이터 차트, 음성 해설이 포함된 고품질 네이티브 파워포인트(PPTX) 발표 자료로 자동 생성하는 AI 에이전트 도구입니다."
+      },
+      "url": "https://github.com/hugohe3/ppt-master",
+      "tags": [
+        "presentation",
+        "ppt",
+        "powerpoint",
+        "ai-agent",
+        "automation",
+        "slides"
+      ],
+      "featured": true
+    },
+    {
+      "id": "headroomlabs-ai-headroom",
+      "repo": "headroomlabs-ai/headroom",
+      "name": "Headroom",
+      "category": "MCP Server",
+      "stars": 81169,
+      "weekly_stars": 165,
+      "open_issues": 352,
+      "description": {
+        "en": "Context compression proxy and MCP server that compacts tool outputs, logs, files, and JSON (60-95% fewer JSON tokens) before they reach the LLM with equivalent accuracy.",
+        "ko": "도구 출력, 로그, 파일 및 JSON 데이터를 LLM 전달 전에 압축(JSON 60~95%, 에이전트 20% 이상 토큰 절감)하여 컨텍스트 효율을 극대화하는 프록시 및 MCP 서버입니다."
+      },
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "tags": [
+        "mcp",
+        "context-compression",
+        "token-optimization",
+        "proxy",
+        "rag"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cline-cline",
+      "repo": "cline/cline",
+      "name": "Cline",
+      "category": "Coding Assistant",
+      "stars": 71995,
+      "weekly_stars": 41,
+      "open_issues": 1832,
+      "description": {
+        "en": "Autonomous AI coding agent for VS Code that creates and edits files, executes terminal commands, and integrates deeply with MCP servers.",
+        "ko": "파일 생성 및 수정, 터미널 명령 실행, MCP 서버 연동을 지원하여 복잡한 개발 작업을 자율적으로 수행하는 VS Code용 AI 코딩 에이전트입니다."
+      },
+      "url": "https://github.com/cline/cline",
+      "tags": [
+        "vscode",
+        "autonomous-coding",
+        "mcp",
+        "dev-agent",
+        "pair-programming"
+      ],
+      "featured": false
+    },
+    {
+      "id": "openinterpreter-open-interpreter",
+      "repo": "openinterpreter/open-interpreter",
+      "name": "Open Interpreter",
+      "category": "Agent Tool",
+      "stars": 69001,
+      "weekly_stars": 11,
+      "open_issues": 32,
+      "description": {
+        "en": "Natural language interface that enables LLMs to run code locally in Python, JS, and Bash with full access to terminal tools and files.",
+        "ko": "LLM이 로컬 환경에서 Python, JS, Bash 코드를 실행하고 터미널 도구와 로컬 파일에 접근할 수 있게 해주는 오픈소스 자연어 인터페이스입니다."
+      },
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "tags": [
+        "code-interpreter",
+        "cli",
+        "local-execution",
+        "terminal",
+        "python",
+        "automation"
+      ],
+      "featured": false
+    },
+    {
+      "id": "upstash-context7",
+      "repo": "upstash/context7",
+      "name": "Context7 MCP",
+      "category": "MCP Server",
+      "stars": 65668,
+      "weekly_stars": 112,
+      "open_issues": 57,
+      "description": {
+        "en": "MCP server that injects up-to-date, version-specific library documentation and code examples directly into AI coding agent prompts to eliminate stale API hallucinations.",
+        "ko": "최신 버전 기준의 공식 라이브러리 문서와 코드 예제를 코딩 에이전트 컨텍스트에 실시간 주입해 구버전 API 환각 문제를 해결하는 필수 MCP 서버입니다."
+      },
+      "url": "https://github.com/upstash/context7",
+      "tags": [
+        "mcp",
+        "documentation",
+        "context",
+        "libraries",
+        "coding-agent"
+      ],
+      "featured": false
+    },
+    {
+      "id": "coreyhaines31-marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "name": "Marketing Skills",
+      "category": "Agent Tool",
+      "stars": 63479,
+      "weekly_stars": 460,
+      "open_issues": 97,
+      "description": {
+        "en": "Specialized marketing skill suite for Claude Code and AI agents covering technical SEO, conversion rate optimization (CRO), copywriting, analytics, and growth engineering.",
+        "ko": "테크니컬 SEO, 전환율 최적화(CRO), 카피라이팅, 애널리틱스 및 그로스 엔지니어링 업무를 Claude Code와 AI 에이전트로 수행할 수 있게 해주는 마케팅 스킬 모음입니다."
+      },
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "tags": [
+        "agent-skills",
+        "seo",
+        "cro",
+        "copywriting",
+        "growth",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "chromedevtools-chrome-devtools-mcp",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "category": "MCP Server",
+      "stars": 59873,
+      "weekly_stars": 256,
+      "open_issues": 115,
+      "description": {
+        "en": "Official Chrome DevTools Model Context Protocol server enabling coding agents to inspect live DOM, debug CSS, capture screenshots, and audit frontend performance.",
+        "ko": "코딩 에이전트가 실시간 DOM을 검사하고, CSS 레이아웃을 디버깅하며, 스크린샷 캡처 및 성능 감사를 수행할 수 있도록 지원하는 구글의 공식 Chrome DevTools MCP 서버입니다."
+      },
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "tags": [
+        "mcp",
+        "devtools",
+        "chrome",
+        "frontend",
+        "dom-inspection",
+        "debugging"
+      ],
+      "featured": false
+    },
+    {
+      "id": "aider-ai-aider",
+      "repo": "Aider-AI/aider",
+      "name": "Aider",
+      "category": "Coding Assistant",
+      "stars": 50319,
+      "weekly_stars": 30,
+      "open_issues": 2000,
+      "description": {
+        "en": "AI pair programming terminal tool that pairs with LLMs to edit local Git repositories, coordinate multi-file changes, and auto-commit.",
+        "ko": "로컬 Git 저장소의 코드를 LLM과 함께 페어 프로그래밍하며 다중 파일 수정과 자동 커밋을 조율하는 터미널 기반 AI 개발 도구입니다."
+      },
+      "url": "https://github.com/Aider-AI/aider",
+      "tags": [
+        "terminal",
+        "cli",
+        "pair-programming",
+        "git-integration",
+        "repo-map"
+      ],
+      "featured": false
+    },
+    {
+      "id": "microsoft-playwright-mcp",
+      "repo": "microsoft/playwright-mcp",
+      "name": "Microsoft Playwright MCP",
+      "category": "MCP Server",
+      "stars": 40320,
+      "weekly_stars": 101,
+      "open_issues": 5,
+      "description": {
+        "en": "Microsoft's official Playwright MCP server enabling LLMs to interact with web pages through structured accessibility snapshots without fragile pixel-based vision scraping.",
+        "ko": "구조화된 접근성 스냅샷 기반으로 LLM이 웹 페이지를 빠르고 결정론적으로 탐색·테스트할 수 있도록 지원하는 마이크로소프트의 공식 Playwright MCP 서버입니다."
+      },
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "tags": [
+        "mcp",
+        "microsoft",
+        "playwright",
+        "browser-automation",
+        "accessibility",
+        "testing"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alexsjones-llmfit",
+      "repo": "AlexsJones/llmfit",
+      "name": "llmfit",
+      "category": "Agent Tool",
+      "stars": 39501,
+      "weekly_stars": 63,
+      "open_issues": 67,
+      "description": {
+        "en": "Fast Rust CLI and agent skill that inspects your system hardware (RAM, VRAM, CPU/GPU) to instantly recommend which of hundreds of local LLM models and quantizations will run smoothly.",
+        "ko": "내 시스템 하드웨어(RAM, VRAM, CPU/GPU)를 분석해 수백 개의 로컬 LLM 모델과 양자화(GGUF/MLX) 중 원활하게 실행 가능한 최적의 모델을 명령어 하나로 찾아주는 Rust 기반 CLI 및 스킬입니다."
+      },
+      "url": "https://github.com/AlexsJones/llmfit",
+      "tags": [
+        "local-llm",
+        "hardware",
+        "gguf",
+        "mlx",
+        "cli",
+        "skill"
+      ],
+      "featured": true
+    },
+    {
+      "id": "dayuanjiang-next-ai-draw-io",
+      "repo": "DayuanJiang/next-ai-draw-io",
+      "name": "Next AI Draw.io MCP",
+      "category": "MCP Server",
+      "stars": 37251,
+      "weekly_stars": 35,
+      "open_issues": 28,
+      "description": {
+        "en": "AI-powered Draw.io diagramming studio and MCP server enabling Claude Code, Cursor, Codex, and VS Code to create, iterate, and edit editable architecture diagrams via chat.",
+        "ko": "Claude Code, Cursor, Codex, VS Code에서 자연어 대화로 편집 가능한 Draw.io 아키텍처 다이어그램을 생성·수정할 수 있게 해주는 웹 앱 및 MCP 서버입니다."
+      },
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "tags": [
+        "mcp",
+        "draw-io",
+        "diagrams",
+        "architecture",
+        "visualization",
+        "claude-code"
+      ],
+      "featured": false
+    },
+    {
+      "id": "github-github-mcp-server",
+      "repo": "github/github-mcp-server",
+      "name": "GitHub Official MCP Server",
+      "category": "MCP Server",
+      "stars": 34855,
+      "weekly_stars": 48,
+      "open_issues": 497,
+      "description": {
+        "en": "GitHub's official Model Context Protocol server providing AI agents seamless, authenticated access to repositories, issues, pull requests, code search, and Actions.",
+        "ko": "AI 에이전트가 GitHub 저장소, 이슈, PR 리뷰, 코드 검색 및 GitHub Actions 워크플로를 직접 안전하게 제어할 수 있도록 제공하는 GitHub 공식 MCP 서버입니다."
+      },
+      "url": "https://github.com/github/github-mcp-server",
+      "tags": [
+        "mcp",
+        "github",
+        "issues",
+        "pull-requests",
+        "actions",
+        "devops"
+      ],
+      "featured": false
+    },
+    {
+      "id": "feder-cr-jobs-applier-ai-agent",
+      "repo": "feder-cr/Jobs_Applier_AI_Agent",
+      "name": "AIHawk Jobs Applier",
+      "category": "Agent Tool",
+      "stars": 32678,
+      "weekly_stars": 12,
+      "open_issues": 1,
+      "description": {
+        "en": "Automated AI agent that searches job boards, matches candidate resumes to requirements, and auto-submits job applications 24/7.",
+        "ko": "채용 플랫폼에서 이력서와 직무 요구사항을 매칭하고, 맞춤형 지원서를 생성하여 자동으로 채용 지원을 제출하는 자율형 AI 에이전트입니다."
+      },
+      "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+      "tags": [
+        "auto-apply",
+        "job-hunting",
+        "resume-matching",
+        "automation",
+        "agent"
+      ],
+      "featured": false
+    },
+    {
+      "id": "composiohq-composio",
+      "repo": "ComposioHQ/composio",
+      "name": "Composio",
+      "category": "Agent Plugin",
+      "stars": 31375,
+      "weekly_stars": 43,
+      "open_issues": 174,
+      "description": {
+        "en": "Open-source agent plugin and integration platform offering 1,000+ authenticated toolkits, managed OAuth, tool search, and a sandboxed workbench for production AI agents.",
+        "ko": "GitHub, Slack, Gmail, Notion 등 1,000개 이상의 인증된 외부 서비스 툴킷과 OAuth 관리, 샌드박스 워크벤치를 제공하는 오픈소스 AI 에이전트 플러그인 플랫폼입니다."
+      },
+      "url": "https://github.com/ComposioHQ/composio",
+      "tags": [
+        "plugins",
+        "toolkits",
+        "integrations",
+        "auth",
+        "mcp",
+        "workbench"
+      ],
+      "featured": false
+    },
+    {
+      "id": "microsoft-semantic-kernel",
+      "repo": "microsoft/semantic-kernel",
+      "name": "Semantic Kernel",
+      "category": "Agent Plugin",
+      "stars": 28819,
+      "weekly_stars": 10,
+      "open_issues": 451,
+      "description": {
+        "en": "Enterprise SDK that integrates AI models with conventional programming languages through modular plugins, memory connectors, and prompt orchestration.",
+        "ko": "모듈식 플러그인, 메모리 커넥터, 프롬프트 오케스트레이션을 통해 AI 모델을 기존 프로그래밍 언어와 원활히 결합하는 마이크로소프트의 엔터프라이즈 SDK입니다."
+      },
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "tags": [
+        "semantic-kernel",
+        "plugins",
+        "connectors",
+        "sdk",
+        "orchestration"
+      ],
+      "featured": false
+    },
+    {
+      "id": "promptfoo-promptfoo",
+      "repo": "promptfoo/promptfoo",
+      "name": "Promptfoo",
+      "category": "Benchmark / Eval",
+      "stars": 27826,
+      "weekly_stars": 63,
+      "open_issues": 1124,
+      "description": {
+        "en": "Declarative evaluation and red-teaming framework for testing prompts, AI agents, and RAG pipelines with side-by-side model comparisons and CI/CD regression checks.",
+        "ko": "프롬프트, AI 에이전트, RAG 파이프라인의 품질 평가와 모델 비교, 자동화된 AI 보안 레드티밍 및 CI/CD 회귀 테스트를 지원하는 표준 평가 프레임워크입니다."
+      },
+      "url": "https://github.com/promptfoo/promptfoo",
+      "tags": [
+        "evaluation",
+        "benchmark",
+        "red-teaming",
+        "testing",
+        "ci-cd",
+        "security"
+      ],
+      "featured": false
+    },
+    {
+      "id": "roo-code-roo-code",
+      "repo": "Roo-Code/Roo-Code",
+      "name": "Roo Code",
+      "category": "Coding Assistant",
+      "stars": 24236,
+      "weekly_stars": 0,
+      "open_issues": 1025,
+      "description": {
+        "en": "Community-driven AI pair programming extension featuring multi-mode agent personas, custom instructions, and extensive MCP tool integration.",
+        "ko": "다중 에이전트 모드, 커스텀 프롬프트 지침, 강력한 MCP 도구 연동을 지원하는 커뮤니티 주도형 AI 코딩 어시스턴트 확장입니다."
+      },
+      "url": "https://github.com/RooCodeInc/Roo-Code",
+      "tags": [
+        "vscode",
+        "multi-mode",
+        "mcp",
+        "coding-agent",
+        "custom-rules"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropics-claude-quickstarts",
+      "repo": "anthropics/claude-quickstarts",
+      "name": "Claude Quickstarts",
+      "category": "Agent Tool",
+      "stars": 21558,
+      "weekly_stars": 175,
+      "open_issues": 263,
+      "description": {
+        "en": "Anthropic reference implementations showcasing Computer Use, agent toolkits, and multi-turn workflows built with Claude 3.5.",
+        "ko": "Claude 3.5를 활용한 컴퓨터 사용(Computer Use), 에이전트 툴킷, 멀티턴 워크플로 패턴을 구현한 Anthropic의 공식 스타터 키트 및 레퍼런스 모음입니다."
+      },
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "tags": [
+        "claude",
+        "computer-use",
+        "anthropic",
+        "agent-toolkit",
+        "starter-kits"
+      ],
+      "featured": false
+    },
+    {
+      "id": "princeton-nlp-swe-agent",
+      "repo": "princeton-nlp/SWE-agent",
+      "name": "SWE-agent",
+      "category": "Benchmark / Eval",
+      "stars": 20894,
+      "weekly_stars": 12,
+      "open_issues": 186,
+      "description": {
+        "en": "Autonomous software engineering agent that resolves real GitHub issues via specialized Agent-Computer Interfaces (ACI) on SWE-bench.",
+        "ko": "특화된 에이전트-컴퓨터 인터페이스(ACI)를 통해 실제 GitHub 이슈를 자율적으로 분석하고 해결하는 SWE-bench 기반 소프트웨어 엔지니어링 에이전트입니다."
+      },
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "tags": [
+        "benchmark",
+        "swe-bench",
+        "software-engineering",
+        "autonomous-agent",
+        "evaluation"
+      ],
+      "featured": false
+    },
+    {
+      "id": "github-copilot-cli",
+      "repo": "github/copilot-cli",
+      "name": "GitHub Copilot CLI",
+      "category": "Coding Assistant",
+      "stars": 11486,
+      "weekly_stars": 14,
+      "open_issues": 2166,
+      "description": {
+        "en": "Command-line interface for GitHub Copilot that translates natural language queries into shell commands and provides interactive terminal explanations.",
+        "ko": "자연어 질의를 쉘 명령어로 변환하고 인터랙티브한 터미널 설명을 제공하는 GitHub Copilot의 공식 커맨드 라인 인터페이스입니다."
+      },
+      "url": "https://github.com/github/copilot-cli",
+      "tags": [
+        "github-copilot",
+        "cli",
+        "terminal",
+        "shell-assistant",
+        "command-line"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mark3labs-mcp-go",
+      "repo": "mark3labs/mcp-go",
+      "name": "MCP-Go",
+      "category": "MCP Server",
+      "stars": 9257,
+      "weekly_stars": 2,
+      "open_issues": 64,
+      "description": {
+        "en": "Idiomatic Go framework and SDK for building high-performance Model Context Protocol (MCP) servers and clients.",
+        "ko": "고성능 Model Context Protocol(MCP) 서버와 클라이언트를 Go 언어로 쉽게 구축할 수 있도록 지원하는 프레임워크이자 SDK입니다."
+      },
+      "url": "https://github.com/mark3labs/mcp-go",
+      "tags": [
+        "mcp",
+        "golang",
+        "sdk",
+        "server-framework",
+        "protocol"
+      ],
+      "featured": false
+    }
+  ]
+}
